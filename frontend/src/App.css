@@ -1,0 +1,164 @@
+/* =========================
+   App Layout
+========================= */
+.app-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  background-color: #f5f6fa;
+  overflow-x: hidden; /* ✅ prevent horizontal scroll */
+}
+
+.app-container {
+  width: 100%;
+  max-width: 1000px;
+  padding: 32px 20px;
+}
+
+/* =========================
+   Global Styles
+========================= */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f5f6fa;
+  color: #2f3640;
+  overflow-x: hidden; /* ✅ hard stop horizontal overflow */
+}
+
+/* =========================
+   Header
+========================= */
+.header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.header h1 {
+  color: #4b7bec;
+  margin-bottom: 6px;
+}
+
+.header p {
+  color: #718093;
+  font-size: 14px;
+}
+
+/* =========================
+   Cards
+========================= */
+.card {
+  background-color: #ffffff;
+  padding: 22px;
+  border-radius: 14px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+  margin-bottom: 24px;
+}
+
+/* =========================
+   Inputs
+========================= */
+input,
+textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 14px;
+  border: 1px solid #dcdde1;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #4b7bec;
+  outline: none;
+  box-shadow: 0 0 6px rgba(75, 123, 236, 0.25);
+}
+
+/* =========================
+   Buttons
+========================= */
+button {
+  background-color: #4b7bec;
+  color: #ffffff;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  background-color: #3867d6;
+}
+
+.copy-btn {
+  background: #2ed573;
+}
+
+.copy-btn:hover {
+  background: #26c281;
+}
+
+/* =========================
+   Job Results
+========================= */
+.job-result {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+  margin-bottom: 26px;
+  animation: scaleIn 0.25s ease-out;
+}
+
+/* =========================
+   Cover Letter Styling
+========================= */
+.cover-letter {
+  background: #ffffff;
+  border: 1px solid #e1e5ee;
+  border-radius: 14px;
+  padding: 22px;
+  margin-top: 14px;
+  font-family: "Georgia", "Times New Roman", serif;
+  line-height: 1.75;
+  color: #2f3640;
+
+  /* ✅ KEY FIXES */
+  white-space: pre-wrap;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+.cover-letter-header {
+  font-size: 15px;
+  font-weight: 600;
+  color: #4b7bec;
+  margin-bottom: 14px;
+  border-bottom: 1px solid #e1e5ee;
+  padding-bottom: 6px;
+}
+
+.cover-letter-signature {
+  margin-top: 24px;
+  font-weight: 600;
+}
+
+/* =========================
+   Animations
+========================= */
+@keyframes scaleIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-scaleIn {
+  animation: scaleIn 0.25s ease-out forwards;
+}
