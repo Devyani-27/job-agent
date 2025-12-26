@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model / cache
+*.pt
+*.pth
+*.onnx
+*.bin
+.cache/
+
+# IDE
+.vscode/
+.idea/
